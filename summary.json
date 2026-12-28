@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "examples": 40,
+  "token_positions": 9714,
+  "selected_positions": 9714,
+  "confirmed_positions": 9632,
+  "unconfirmed_positions": 82,
+  "already_settled_at_first_loop": 3059,
+  "fixed_cohort_positions": 9574,
+  "fixed_cohort_problems": 40,
+  "horizon": 24,
+  "confirmation": 5,
+  "replay_mismatched_positions": 38,
+  "js_at_settling_quartiles_nats": {
+    "0.25": 0.0215705051086843,
+    "0.5": 0.0769212432205677,
+    "0.75": 0.16816995665431023
+  },
+  "numerical_step_clips": 16907,
+  "numerical_endpoint_clips": 15181,
+  "material_step_inconsistencies": 0,
+  "material_endpoint_inconsistencies": 0,
+  "probability_vectors_available": false
+}

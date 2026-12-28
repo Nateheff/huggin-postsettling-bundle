@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "seed": 42,
+  "count": 40,
+  "max_new_tokens": 384,
+  "loops": 64,
+  "generation_loops": 64,
+  "model": "tomg-group-umd/huginn-0125",
+  "dtype": "bfloat16",
+  "upstream_commit": "3429a8d61fdae95d441cb18eb3bd695268d086f4",
+  "upstream_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "collector_sha256": "669bef86aadb7a7f6220cc6e373636cc3f37a04e4286e1d5305a5fa78b338a8b",
+  "prompt_system": "You are a helpful assistant that is capable of helping users with mathematical reasoning.",
+  "instruction": "\nSolve this problem step by step. End with a line of the form #### followed by your final numerical answer.",
+  "model_revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "validation_updates": [
+    {
+      "reason": "Replace shortened-prefix test with same-shape future-token perturbation",
+      "previous_collector_sha256": "194421a3252bfa7d37639ccf51e73744c9a6d4779a9b7d099298df24275575db",
+      "collector_sha256": "669bef86aadb7a7f6220cc6e373636cc3f37a04e4286e1d5305a5fa78b338a8b"
+    }
+  ]
+}
